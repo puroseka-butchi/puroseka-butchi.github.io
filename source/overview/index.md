@@ -146,5 +146,6 @@ toc:
 {% library_side_list_end %}
 
 {% library_project Bài viết %}
+{% library_notice "https://assets.st-note.com/production/uploads/images/342857301/rectangle_large_type_2_f3b1b5630caed1f68b92a869c3a21d1b.png?width=1200" | Phỏng vấn thiết kế minh họa - Yakusoku no Passerelle | 2026/11/30 | Xem thêm | /translations/preview-design-wl3pt1/ | notice %}
 {% library_notice /images/translations/preview_design/Airi7/1.webp | Phỏng vấn thiết kế minh họa - Open up new horizons! | 2026/10/31 | Xem thêm | /translations/preview-design-airi7/ | notice %}
 {% library_notice /images/translations/magical-mirai-2026-kasamura-tota/mv-07.webp| Phỏng vấn Kasamura Tota - Magical Mirai 2026 | 2026/07/11 | Xem thêm | /translations/magical-mirai-2026-phong-van-kasamura-tota/ | notice %}
